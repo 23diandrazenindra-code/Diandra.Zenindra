@@ -1,0 +1,82 @@
+/* Tema warna */
+:root {
+    --ungu: #7b2fff;
+    --pink: #ff2fb3;
+    --bg: #f7e9ff;
+    --teks: #420075;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, var(--ungu), var(--pink));
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: var(--bg);
+    padding: 35px;
+    width: 360px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0,0,0,0.25);
+}
+
+.judul {
+    color: var(--teks);
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+#taskInput {
+    width: 90%;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid var(--ungu);
+    border-radius: 10px;
+    outline: none;
+    transition: 0.25s;
+}
+
+#taskInput:focus {
+    border-color: var(--pink);
+    box-shadow: 0 0 10px rgba(255, 47, 179, 0.5);
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+    text-align: left;
+}
+
+#taskList li {
+    background: white;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    border-left: 6px solid var(--ungu);
+    transition: 0.25s;
+}
+
+#taskList li:hover {
+    transform: scale(1.03);
+}
+
+#taskList li.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+    border-left-color: var(--pink);
+}
+
+.footer {
+    margin-top: 20px;
+    font-size: 14px;
+    color: var(--teks);
+}
